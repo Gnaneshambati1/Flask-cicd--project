@@ -36,4 +36,4 @@ flask-cicd-project/
 - Flask
 - GitHub Actions
 - Ubuntu
-- AWS EC2 instance 
+- AWS EC2  
